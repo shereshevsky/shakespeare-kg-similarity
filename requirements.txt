@@ -1,0 +1,21 @@
+# Core
+networkx>=3.0
+matplotlib>=3.7
+numpy>=1.24
+pandas>=2.0
+scipy>=1.10
+
+# LLM Extraction
+llama-index>=0.10
+llama-index-llms-openai>=0.1
+llama-index-embeddings-openai>=0.1
+openai>=1.0
+python-dotenv>=1.0
+
+# Graph Similarity
+netlsd>=1.0
+grakel>=0.1
+
+# Analysis & Embedding
+scikit-learn>=1.3
+umap-learn>=0.5
